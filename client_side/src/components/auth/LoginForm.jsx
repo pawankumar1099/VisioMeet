@@ -63,8 +63,6 @@ function LoginForm() {
                     <button type="submit" className={styles.btn}>Login</button>
                 </form>
 
-                <p style={{textAlign:'center',marginTop:'10px'}}>or</p>
-                <a className={styles['google-btn']} href="/api/auth/google">Continue with google</a>
                 <p className={styles.footer}>
                     Create new account? <Link to="/register">Sign in</Link>
                 </p>

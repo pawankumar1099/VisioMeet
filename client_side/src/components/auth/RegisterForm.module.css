@@ -13,7 +13,7 @@
     width: 100%;
     max-width: 400px;
     box-shadow: 0 20px 50px rgba(13, 102, 120, 0.25);
-    display: flex; /* for google button */
+    display: flex;
     flex-direction: column;
 }
 .head{
@@ -88,13 +88,4 @@
 
 .footer a:hover {
     text-decoration: underline;
-}
-
-.google-btn{
-    text-align: center;
-    padding: 12px;
-    color: #080808;
-    border:1px solid #080808;
-    cursor: pointer;
-    text-decoration: none;
 }
